@@ -1,0 +1,6 @@
+order_id,customer_name,product,quantity,price,order_date
+1001,Amit,Laptop,1,55000,2025-01-01
+1002,Priya,Mouse,2,500,2025-01-02
+1003,Rahul,Keyboard,1,1200,2025-01-03
+1004,Sneha,Monitor,1,10000,2025-01-04
+1005,Arjun,Mouse,3,500,2025-01-05
